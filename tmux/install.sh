@@ -49,14 +49,15 @@ function install_packs() {
 		install_plugin "$PACK_DIR" "$plugin"
 	done
 
+	"$PACK_DIR/tpm/bin/install_plugins"
+	"$PACK_DIR/tpm/bin/update_plugins" all
+
 	if tmux info >/dev/null 2>&1; then
 		tmux source-file "$HOME/.tmux.conf"
 	fi
 
-	"$PACK_DIR/tpm/bin/install_plugins"
-
 	echo ""
-	echo "Tmux plugins installed under $PACK_DIR"
+	echo "Tmux plugins installed and updated under $PACK_DIR"
 }
 
 install_tmux_conf
