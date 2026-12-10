@@ -1,0 +1,8 @@
+# Snippets sourced by ~/.bashrc, top to bottom
+# One file per line. Comment a line out with '#' to turn that snippet off
+
+aliases.bash
+prompt.bash
+env.bash
+git-completion.bash
+terminal.bash
